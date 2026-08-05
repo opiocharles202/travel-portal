@@ -1,0 +1,11 @@
+# backend/ and frontend/ are independently version controlled (their own git repos)
+backend/
+frontend/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
